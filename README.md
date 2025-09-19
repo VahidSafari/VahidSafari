@@ -1,6 +1,6 @@
-# 👋 Hello, I’m Master
+# 👋 Hello, I’m Vahid
 
-Senior Android Engineer with 7+ years of experience in architecting resilient, high-performance mobile apps. I specialize in driving growth, improving stability, and building scalable solutions used by millions of daily users.
+Senior Android Engineer with 7+ years of experience in architecting resilient, high-performance mobile apps. I specialize in driving growth, improving stability, and building scalable solutions used by 4 millions of daily users.
 
 ---
 
